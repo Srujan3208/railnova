@@ -62,3 +62,10 @@ A separate Stage 1 frontend-prototype brief and handoff pack is preserved under 
 Project overview, architecture notes and current implementation status: https://srujan-portfolio-dun.vercel.app/projects/railnova/
 
 Author: [Srujan](https://srujan-portfolio-dun.vercel.app/srujan/)
+
+## Live deployment
+
+- **Website:** https://railnova-phi.vercel.app/
+- **Portfolio overview:** https://srujan-portfolio-dun.vercel.app/projects/railnova/
+
+The deployed website is an application deployment. Railway schedules, fares, seat inventory, booking, PNR and payment capabilities remain unavailable until authorised providers and production integrations are configured.
