@@ -788,3 +788,89 @@ html[data-theme="dark"] .bk-station-grid .bk-station-field>span{color:#c2d2e3!im
   .bk-header-actions .bk-help{padding:4px!important}
   .bk-header-actions .bk-profile-button{width:31px!important;height:31px!important}
 }
+
+
+/* Results route summary: readable columns with dedicated spacing for every journey field. */
+.bk-route-summary{
+  display:grid!important;
+  grid-template-columns:minmax(150px,1.35fr) 22px minmax(150px,1.35fr) minmax(125px,1fr) minmax(125px,1fr) auto!important;
+  align-items:center!important;
+  gap:clamp(10px,1.5vw,20px)!important;
+  padding:20px!important;
+  margin:18px 0 22px!important;
+  min-width:0!important;
+  background:linear-gradient(115deg,#fff 0%,#f5f9fd 100%)!important;
+  border:1px solid #e0e9f2!important;
+  border-radius:15px!important;
+}
+.bk-route-summary>div{display:grid;gap:8px;min-width:0}
+.bk-route-summary>div small{font-size:9px;letter-spacing:.12em;font-weight:900;color:#8292a3;white-space:nowrap}
+.bk-route-summary>div b{
+  display:block;min-width:0;font:800 14px/1.4 Manrope,sans-serif;color:#173f65;
+  white-space:normal;overflow-wrap:anywhere;word-break:normal;
+}
+.bk-route-summary .bk-route-arrow{justify-self:center;color:#8da2b6;width:18px;height:18px}
+.bk-route-summary .bk-route-swap{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-width:96px;height:42px;padding:0 13px;border:1px solid #d6e3ef;
+  border-radius:10px;background:#fff;color:#155a96;font-size:11px;font-weight:800;
+  white-space:nowrap;flex:none;
+}
+.bk-results-status{
+  display:flex;align-items:center;gap:10px;min-height:44px;
+  margin:20px 0 10px;padding:11px 15px;
+  border:1px solid #e0e9f2;border-radius:10px;background:#f7faff;
+}
+.bk-results-status>b{font-size:12px;font-weight:800;color:#315574;line-height:1.5}
+.bk-results-toolbar{
+  display:block!important;margin:0 0 18px!important;padding:0!important;
+}
+.bk-results-toolbar .bk-filter-controls{
+  display:flex;align-items:end;gap:12px;flex-wrap:wrap;
+  padding:14px 15px;border:1px solid #e5edf5;border-radius:11px;background:#fff;
+}
+.bk-results-toolbar .bk-filter-controls label{
+  display:grid;gap:6px;min-width:130px;font-size:10px;font-weight:800;color:#71859a;
+}
+.bk-results-toolbar .bk-filter-controls select{
+  height:40px;min-width:130px;padding:0 11px;border:1px solid #dce6f0;
+  border-radius:8px;background:#f8fbfe;color:#244665;font-size:11px;
+}
+.bk-results-toolbar .bk-filter-controls .bk-clear-filters{
+  min-height:40px;padding:0 13px;white-space:nowrap;
+}
+@media(max-width:900px){
+  .bk-route-summary{
+    grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr) minmax(115px,.85fr) minmax(115px,.85fr)!important;
+    gap:12px!important;
+  }
+  .bk-route-summary .bk-route-swap{grid-column:1/-1;justify-self:end}
+}
+@media(max-width:640px){
+  .bk-route-summary{
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+    gap:16px 14px!important;padding:17px!important;
+  }
+  .bk-route-summary .bk-route-arrow{display:none}
+  .bk-route-summary .bk-route-from{grid-column:1;grid-row:1}
+  .bk-route-summary .bk-route-to{grid-column:2;grid-row:1}
+  .bk-route-summary .bk-route-date{grid-column:1;grid-row:2}
+  .bk-route-summary .bk-route-class{grid-column:2;grid-row:2}
+  .bk-route-summary>div b{font-size:13px;line-height:1.45}
+  .bk-route-summary .bk-route-swap{grid-column:1/-1;justify-self:end;height:40px}
+  .bk-results-status{margin:16px 0 9px;padding:11px 13px}
+  .bk-results-status>b{font-size:12px}
+  .bk-results-toolbar .bk-filter-controls{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;
+    padding:13px;
+  }
+  .bk-results-toolbar .bk-filter-controls>label{min-width:0;width:100%}
+  .bk-results-toolbar .bk-filter-controls select{width:100%;min-width:0}
+  .bk-results-toolbar .bk-filter-controls .bk-clear-filters{justify-self:start}
+}
+@media(max-width:360px){
+  .bk-route-summary{gap:13px 9px!important;padding:13px!important}
+  .bk-route-summary>div b{font-size:12px}
+  .bk-results-toolbar .bk-filter-controls{gap:8px;padding:10px}
+  .bk-results-toolbar .bk-filter-controls select{font-size:10px;padding-inline:8px}
+}
