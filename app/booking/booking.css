@@ -713,3 +713,12 @@ html[data-theme="dark"] .bk-station-grid .bk-station-field>span{color:#c2d2e3!im
  .bk-route{padding:15px!important;gap:13px!important}
  .bk-toolbar{padding:14px!important}
 }
+
+/* Booking page: remove the auxiliary right rail and give the journey flow full width */
+.bk-layout{
+  grid-template-columns:minmax(0,1fr)!important;
+  gap:0!important;
+}
+.bk-side{
+  display:none!important;
+}
